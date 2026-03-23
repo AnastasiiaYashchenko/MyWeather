@@ -1,0 +1,1 @@
+export const apiKey: string = 'd84ec6653c448803d06e2cca73672264';

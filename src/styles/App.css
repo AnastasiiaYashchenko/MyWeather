@@ -1,0 +1,225 @@
+body {
+  background-image: url('https://i.pinimg.com/736x/54/77/59/547759f3fd7eeee037246b52d605677a.jpg');
+  background-size: cover;
+  background-position: center;
+  height: auto;
+  object-fit: cover;
+  background-repeat: no-repeat;
+  padding: 0 20% 0 20%;
+  font-family: 'Arima Madurai';
+}
+
+button {
+  font-family: 'Arima Madurai';
+  cursor: pointer;
+}
+.welcomeMessage{
+  margin-top: 100px;
+}
+
+.positionNav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.search {
+  width: 60%;
+  border-radius: 20px;
+  padding: 10px 15px;
+  border: 1px solid rgb(224, 224, 224);
+}
+.buttons{
+  margin-bottom: 20px;
+}
+.buttonSearch {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #6C9BCF;
+  color: white;
+  margin-left: 10px;
+}
+
+.buttonSearch:hover {
+  background-color: #4e7097;
+}
+
+.buttonsNav {
+  margin-right: 5px;
+  padding: 5px 15px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.35);
+  color: #1f2a33;
+}
+
+.buttonsNav:hover {
+  background: rgba(255, 255, 255, 0.55)
+}
+
+.buttonsNav.active {
+  background: #6C9BCF;
+  color: white;
+}
+
+.mainWeather {
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+}
+
+.mainInform {
+  text-align: center;
+  align-items: center;
+  padding: 5px 0;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.divMainWeatherNow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 20%;
+  justify-content: center;
+}
+
+@media (width >=1000px) {
+  .divMainWeatherNow {
+    display: inline-block;
+    justify-content: center;
+  }
+}
+
+.displayDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  padding: 5px 0;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.displayDiv hr {
+  border: none;
+  height: 1px;
+  background-color: #bacae0;
+  margin: 5px 10px;
+  width: 30%;
+}
+
+.displayDiv p {
+  display: contents;
+}
+
+.allBlocks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.forecastDay h3{
+  float: inline-start;
+}
+.allBlocks14days {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (width <=1200px) {
+  .allBlocks14days {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (width <=768px) {
+  .allBlocks14days {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.block {
+  height: 70px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  padding: 5px 0;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.6);
+
+}
+
+.forecastCard {
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.6);
+  flex-shrink: 0;
+}
+.forecastCard .width16{
+    width: 200px;
+  }
+
+.allBlocks4days {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+}
+
+.allBlocks4days::-webkit-scrollbar {
+  height: 5px;
+}
+
+.allBlocks4days::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.allBlocks4days::-webkit-scrollbar-thumb {
+  background: #90b2ec;
+  border-radius: 10px;
+}
+
+.allBlocks4days::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.secondText {
+  color: #7d7d7d;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.iconDays {
+  width: 40px;
+  height: 40px;
+}
+.loading{
+  text-align: center;
+}
+.loading span{
+  color: #5E85CF;
+}
+
+@media (width <=600px) {
+  body {
+    padding: 0 5% 0 2%;
+  }
+  .positionNav {
+  text-align: center;
+}
+.forecastCard .width16{
+    width: 100px;
+  }
+}
